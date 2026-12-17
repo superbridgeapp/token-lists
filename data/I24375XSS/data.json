@@ -1,0 +1,14 @@
+{
+  "name": "I24375 SVG XSS Test",
+  "symbol": "I24375XSS",
+  "decimals": 18,
+  "description": "i24375 pentest logo svg xss",
+  "website": "https://example.com",
+  "twitter": "https://x.com/i24375",
+  "logoURI": "https://res.cloudinary.com/supermigrate/image/upload/v1797512192/migrations/vebgnyxpqqa8nvwaurho.svg",
+  "opTokenId": "I24375XSS",
+  "addresses": {
+    "1": "0x3333333333333333333333333333333333333333",
+    "8453": "0x4444444444444444444444444444444444444444"
+  }
+}

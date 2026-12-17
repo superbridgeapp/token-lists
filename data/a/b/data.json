@@ -1,0 +1,14 @@
+{
+  "name": "trav test",
+  "symbol": "a/b",
+  "decimals": 18,
+  "description": "test",
+  "website": "https://example.com",
+  "twitter": "https://x.com/t",
+  "logoURI": "https://res.cloudinary.com/supermigrate/image/upload/v1797509794/migrations/d6aouqiklhl3tvmqywsb.svg",
+  "opTokenId": "a/b",
+  "addresses": {
+    "1": "0x1111111111111111111111111111111111111111",
+    "8453": "0x2222222222222222222222222222222222222222"
+  }
+}
